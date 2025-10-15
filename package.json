@@ -9,7 +9,7 @@
     "dev": "electron .",
     "test": "jest",
     "lint": "eslint src --ext .js",
-    "build": "electron-builder -mwl"
+    "build": "electron-builder --publish=never"
   },
   "devDependencies": {
     "electron": "^31.7.7",
@@ -24,14 +24,10 @@
       "assets/**/*",
       "package.json"
     ],
-    "mac": {
-      "category": "public.app-category.utilities"
-    },
+    
     "win": {
       "target": "nsis"
-    },
-    "linux": {
-      "target": "AppImage"
     }
+    
   }
 }
